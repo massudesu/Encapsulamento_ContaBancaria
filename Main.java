@@ -5,6 +5,8 @@ void main() {
     ContaBancaria contaBancaria = new ContaBancaria(0f);
     String nome = IO.readln("Qual é seu nome: ");
     contaBancaria.setTitular(nome);
+    Float limite = Float.parseFloat(IO.readln("Quando você quer de limite(ATE R$1000, se passar NAO TERA LIMITE!!!!!): "));
+    contaBancaria.setLimite(limite);
     while (true) {
 
         println("=========================================");
@@ -43,7 +45,7 @@ void main() {
 
             case "3":
                 println("Seu saldo atual é: R$ " + contaBancaria.getSaldo());
-                contaBancaria.setLimite(10f);
+
                 println("Seu limite é de: R$ " + contaBancaria.getLimite());
 
                 break;

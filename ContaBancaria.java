@@ -26,7 +26,12 @@ public class ContaBancaria {
     }
 
     public void setLimite(Float limite) {
-        this.limite = limite;
+        if (limite > 1000) {
+            IO.println("Nao pode ter mais de 1000 de limite, eu avisei ");
+        } else {
+                this.limite = limite;
+        }
+
     }
 
     public float depositar(float valor) {
