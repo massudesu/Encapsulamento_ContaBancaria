@@ -3,8 +3,8 @@ public class ContaBancaria {
     private float saldo;
     private Float limite; // Valor adicional caso o saldo não seja suficiente
 
-    public ContaBancaria(float saldo) {
-        this.saldo = saldo;
+    public ContaBancaria() {
+        this.saldo = 0;
     }
 
     // Getters

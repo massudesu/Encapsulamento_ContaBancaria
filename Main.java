@@ -2,7 +2,7 @@ import static java.lang.IO.*;
 
 void main() {
 
-    ContaBancaria contaBancaria = new ContaBancaria(0f);
+    ContaBancaria contaBancaria = new ContaBancaria();
     String nome = IO.readln("Qual é seu nome: ");
     contaBancaria.setTitular(nome);
     Float limite = Float.parseFloat(IO.readln("Quando você quer de limite(ATE R$1000, se passar NAO TERA LIMITE!!!!!): "));
